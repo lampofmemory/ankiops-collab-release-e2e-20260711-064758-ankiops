@@ -225,3 +225,8 @@ pre code {
 	color: #c9d1d9;
 	background-color: transparent;
 }
+
+/* Release-candidate collaboration styling round two. */
+.rc-e2e-marker-064758 {
+	outline: 1px solid #5b8def;
+}
