@@ -63,3 +63,7 @@ ankiops fa
 Use the same `status` and `submit` workflow for maintainer-authored changes.
 
 See the [AnkiOps README](https://github.com/visserle/AnkiOps) for the full command reference and synchronization details.
+
+## Release-candidate note
+
+This README-only maintainer update must not require an Anki sync.
